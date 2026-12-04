@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Hamidreza Khazaie, network and cloud security consultant">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Hamidreza Khazaie, Senior Network Security Engineer">
 <style>
   .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
   .sans { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -14,10 +14,10 @@
 <rect x="60" y="56" width="46" height="36" rx="6" fill="none" stroke="#e8e9eb" stroke-width="2.5"/>
 <text class="mono" x="83" y="80" text-anchor="middle" font-size="16" font-weight="600" fill="#e8e9eb">HK</text>
 <text class="sans" x="122" y="81" font-size="22" font-weight="600" fill="#e8e9eb">Hamidreza Khazaie</text>
-<text class="mono" x="60" y="146" font-size="17" letter-spacing="1.5" fill="#ff8a5e">NETWORK &amp; CLOUD SECURITY CONSULTANT</text>
+<text class="mono" x="60" y="146" font-size="17" letter-spacing="1.5" fill="#ff8a5e">SENIOR NETWORK SECURITY ENGINEER</text>
 <text class="sans" x="58" y="212" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#e8e9eb">Secure networks,</text>
 <text class="sans" x="58" y="270" font-size="54" font-weight="700" letter-spacing="-1.5" fill="#e8e9eb">calm changes.</text>
-<text class="mono" x="60" y="330" font-size="16" fill="#949aa2"><tspan fill="#e8e9eb">secureops.it</tspan>   ·   Rome, Italy   ·   <tspan fill="#3fbf7f">●</tspan> available for projects</text>
+<text class="mono" x="60" y="330" font-size="16" fill="#949aa2"><tspan fill="#e8e9eb">secureops.it</tspan>   ·   Rome, Italy   ·   <tspan fill="#3fbf7f">●</tspan> immediately available</text>
 <g transform="translate(740 40)">
   <rect x="0" y="0" width="420" height="300" rx="12" fill="#13161a" stroke="#24282e"/>
   <g transform="translate(20 18)">

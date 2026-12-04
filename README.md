@@ -1,17 +1,24 @@
 <a href="https://www.secureops.it">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Hamidreza Khazaie, network and cloud security consultant. Secure networks, calm changes." src="assets/banner-light.svg" width="100%">
+    <img alt="Hamidreza Khazaie, senior network security engineer. Secure networks, calm changes." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
 ### Hi, I’m Hamidreza 👋
 
-I help companies design, secure and change their networks and cloud with confidence. For 12+ years I’ve worked on firewalls, AWS, VPNs and segmentation for banks, ports, airlines and SaaS platforms. I care as much about the plan and the handover as about the configuration.
+**Senior Network Security Engineer** with 12 years designing, migrating and operating enterprise firewalls and networks for banking, public-sector, broadcasting, industrial and security SaaS environments.
 
-Based in **Rome**, working with teams across Europe. Currently **available for new projects**.
+Based in **Rome**, **immediately available**, with a Partita IVA.
 
-### How I can help
+| Where | Open to |
+|---|---|
+| **Rome** | Permanent, contract or B2B · on-site, hybrid or remote |
+| **Italy** | Permanent or contract · hybrid or remote |
+| **EU** | Contract or B2B · remote or business travel |
+| **Elsewhere** | Contract or B2B · remote, travel or fixed-term on-site projects |
+
+### Problems I solve
 
 | | |
 |---|---|
@@ -20,12 +27,6 @@ Based in **Rome**, working with teams across Europe. Currently **available for n
 | **Firewall migration** | New firewalls or vendors with a reviewed rule base, a tested cutover and a way back. |
 | **Hybrid cloud** | Offices, data centre and AWS connected over encrypted tunnels with one place to control access. |
 | **Audit readiness** | Monitoring, controls and evidence in place before the SOC 2 auditor arrives. |
-
-### How I work
-
-`01 Look` → `02 Draw` → `03 Change` → `04 Hand over`
-
-> I’d rather spend an extra day planning than an extra night rolling back.
 
 ### Open source
 
@@ -40,9 +41,9 @@ $ fwmigrate convert asa-running.cfg --map interfaces.map
 
 ### Platforms I work with
 
-`Cisco Firepower / ASA` `FortiGate` `Juniper SRX` `Palo Alto` `AWS` `Cloudflare ZTNA` `Wazuh` `SD-WAN`
+`Cisco Firepower / ASA` `FortiGate` `Juniper SRX` `Palo Alto` `AWS` `Cloudflare ZTNA` `Wazuh` `SD-WAN` `Cisco ISE` `F5 BIG-IP`
 
-**Certified:** AWS Solutions Architect – Associate · Fortinet FortiOS 7.6 Administrator
+**Certified:** Fortinet NSE 4 (FortiOS 7.6) · Wazuh Certified Security Engineer · AWS Solutions Architect – Associate, Cloud Practitioner, AI Practitioner · Cisco CCNP and CCNA (2016)
 
 ### Get in touch
 

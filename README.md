@@ -1,7 +1,7 @@
 <a href="https://www.secureops.it">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img alt="Hamidreza Khazaie, senior network security engineer. Secure networks, calm changes." src="assets/banner-light.svg" width="100%">
+    <img alt="Hamidreza Khazaie, senior network security engineer. Network security, built to hold." src="assets/banner-light.svg" width="100%">
   </picture>
 </a>
 
@@ -9,7 +9,7 @@
 
 **Senior Network Security Engineer** with 12 years designing, migrating and operating enterprise firewalls and networks for banking, public-sector, broadcasting, industrial and security SaaS environments.
 
-Based in **Rome**, **immediately available**, with a Partita IVA.
+Based in **Rome**, with a Partita IVA.
 
 | Where | Open to |
 |---|---|
